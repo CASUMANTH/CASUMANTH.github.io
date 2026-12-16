@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumanth Reddy Kondavaripalli | CMA & Finance Analyst</title>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 64px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 8px; }
+    header p { font-size: 1.1rem; color: #cbd5e1; max-width: 650px; margin: 0 auto 20px; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: 10px 22px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 4px;
+    }
+    .btn-outline {
+      background: transparent;
+      border: 1px solid #94a3b8;
+    }
+    main { max-width: 920px; margin: 40px auto; padding: 0 20px; }
+    section { margin-bottom: 48px; }
+    h2 {
+      font-size: 1.4rem;
+      color: var(--primary);
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+      padding-bottom: 4px;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .card h3 { color: var(--primary); font-size: 1.1rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 10px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .skill-tag {
+      background: #e0e7ff;
+      color: #1e40af;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    footer {
+      text-align: center;
+      padding: 32px 20px;
+      background: var(--primary);
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+    footer a { color: #60a5fa; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sumanth Reddy Kondavaripalli</h1>
+    <p>Qualified Cost &amp; Management Accountant (CMA) | Financial Planning &amp; Analysis, Statutory Audit, Taxation &amp; Financial Modeling</p>
+    <a href="#projects" class="btn">View Portfolio</a>
+    <a href="#contact" class="btn btn-outline">Contact Me</a>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>Qualified Cost and Management Accountant (ICMAI, 2026) based in Bengaluru with hands-on experience across statutory audits, direct &amp; indirect taxation, Ind AS financial reporting, variance analysis, and corporate financial modeling. Skilled in translating complex financial and ledger data into actionable management insights.</p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="card">
+        <h3>Finance, Accounting &amp; Audit Intern — Suresh Ganesh &amp; Co.</h3>
+        <div class="meta">Hyderabad | 2025 – 2026</div>
+        <ul>
+          <li>Filed 150+ Income Tax Returns and prepared GSTR-1, GSTR-3B, GSTR-9, and GSTR-9C compliance filings.</li>
+          <li>Supported statutory bank audits, reviewed financial statements under Ind AS, and reconciled general ledgers in Tally Prime and Zoho Books.</li>
+          <li>Prepared Credit Monitoring Arrangement (CMA) projections for 10–15 client working capital and term loan proposals.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Finance &amp; Accounting Intern — Datla &amp; Associates</h3>
+        <div class="meta">Hyderabad | 2024 – 2025</div>
+        <ul>
+          <li>Reconciled TDS ledgers, organized trial balances, and prepared working schedules for statutory ROC compliance.</li>
+          <li>Compiled and verified financial statements across multi-entity client accounts in Tally Prime and Zoho Books.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects &amp; Financial Models</h2>
+      <div class="card">
+        <h3>Equity Valuation &amp; 3-Statement Financial Model — TCS &amp; Netflix</h3>
+        <div class="meta">Financial Modeling | Valuation | Excel</div>
+        <p>Built dynamic 3-statement financial models incorporating historical performance analysis, revenue drivers, working capital schedules, and Discounted Cash Flow (DCF) valuation.</p>
+      </div>
+
+      <div class="card">
+        <h3>Credit Monitoring Arrangement (CMA) &amp; Working Capital Models</h3>
+        <div class="meta">Corporate Finance | Bank Compliance</div>
+        <p>Structured multi-year financial projections, ratio analysis (DSCR, Current Ratio, MPBF), and cash flow statements for 10+ corporate banking facilities.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Core Skills &amp; Tools</h2>
+      <div class="skills-grid">
+        <span class="skill-tag">FP&amp;A &amp; Variance Analysis</span>
+        <span class="skill-tag">Financial Modeling &amp; Valuation</span>
+        <span class="skill-tag">Ind AS &amp; Statutory Audit</span>
+        <span class="skill-tag">GST &amp; Income Tax Compliance</span>
+        <span class="skill-tag">Cost Accounting</span>
+        <span class="skill-tag">SAP FI-CO</span>
+        <span class="skill-tag">Tally Prime</span>
+        <span class="skill-tag">Zoho Books</span>
+        <span class="skill-tag">Advanced Microsoft Excel</span>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Qualifications &amp; Certifications</h2>
+      <div class="card">
+        <ul>
+          <li><strong>Cost and Management Accountant (CMA)</strong> — Institute of Cost Accountants of India (ICMAI), Qualified June 2026</li>
+          <li><strong>SAP Finance &amp; Controlling (FI-CO) Power User</strong> — SAP Learning Hub</li>
+          <li><strong>e-Filing Certification (Income Tax, GST, TDS, ROC)</strong> — ICMAI</li>
+          <li><strong>Microsoft Office Specialist (Excel &amp; Word)</strong> — Microsoft Imagine Academy</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p><strong>Get in Touch</strong></p>
+    <p style="margin-top: 8px;">
+      Bengaluru, Karnataka, India &bull;
+      <a href="mailto:your.email@example.com">your.email@example.com</a> &bull;
+      <a href="https://www.linkedin.com" target="_blank">LinkedIn Profile</a>
+    </p>
+  </footer>
+
+</body>
+</html>
