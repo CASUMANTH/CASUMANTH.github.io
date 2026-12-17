@@ -78,6 +78,34 @@
       font-size: 0.9rem;
       font-weight: 500;
     }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .service-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .service-card h3 {
+      color: var(--primary);
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+    .about-subsection { margin-top: 24px; }
+    .about-subsection h3 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+    @media (max-width: 600px) {
+      header { padding: 48px 16px; }
+      header h1 { font-size: 1.8rem; }
+      main { margin: 28px auto; }
+    }
     footer {
       text-align: center;
       padding: 32px 20px;
@@ -93,7 +121,7 @@
   <header>
     <h1>Sumanth Reddy Kondavaripalli</h1>
     <p>Qualified Cost &amp; Management Accountant (CMA) | Financial Planning &amp; Analysis, Statutory Audit, Taxation &amp; Financial Modeling</p>
-    <a href="#projects" class="btn">View Portfolio</a>
+    <a href="#services" class="btn">View Services</a>
     <a href="#contact" class="btn btn-outline">Contact Me</a>
   </header>
 
@@ -102,70 +130,98 @@
       <h2>About Me</h2>
       <div class="card">
         <p>Qualified Cost and Management Accountant (ICMAI, 2026) with hands-on experience across statutory audits, direct &amp; indirect taxation, Ind AS financial reporting, variance analysis, and corporate financial modeling. Skilled in translating complex financial and ledger data into actionable management insights.</p>
+
+        <div class="about-subsection">
+          <h3>Experience</h3>
+          <div class="card">
+            <h3>Finance, Accounting &amp; Audit Intern — Suresh Ganesh &amp; Co.</h3>
+            <div class="meta">Hyderabad | 2025 – 2026</div>
+            <ul>
+              <li>Filed 150+ Income Tax Returns and prepared GSTR-1, GSTR-3B, GSTR-9, and GSTR-9C compliance filings.</li>
+              <li>Supported statutory bank audits, reviewed financial statements under Ind AS, and reconciled general ledgers in Tally Prime and Zoho Books.</li>
+              <li>Prepared Credit Monitoring Arrangement (CMA) projections for 10–15 client working capital and term loan proposals.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Finance &amp; Accounting Intern — Datla &amp; Associates</h3>
+            <div class="meta">Hyderabad | 2024 – 2025</div>
+            <ul>
+              <li>Reconciled TDS ledgers, organized trial balances, and prepared working schedules for statutory ROC compliance.</li>
+              <li>Compiled and verified financial statements across multi-entity client accounts in Tally Prime and Zoho Books.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="about-subsection">
+          <h3>Featured Projects &amp; Financial Models</h3>
+          <div class="card">
+            <h3>Equity Valuation &amp; 3-Statement Financial Model — TCS &amp; Netflix</h3>
+            <div class="meta">Financial Modeling | Valuation | Excel</div>
+            <p>Built dynamic 3-statement financial models incorporating historical performance analysis, revenue drivers, working capital schedules, and Discounted Cash Flow (DCF) valuation.</p>
+          </div>
+
+          <div class="card">
+            <h3>Credit Monitoring Arrangement (CMA) &amp; Working Capital Models</h3>
+            <div class="meta">Corporate Finance | Bank Compliance</div>
+            <p>Structured multi-year financial projections, ratio analysis (DSCR, Current Ratio, MPBF), and cash flow statements for 10+ corporate banking facilities.</p>
+          </div>
+        </div>
+
+        <div class="about-subsection">
+          <h3>Core Skills &amp; Tools</h3>
+          <div class="skills-grid">
+            <span class="skill-tag">FP&amp;A &amp; Variance Analysis</span>
+            <span class="skill-tag">Financial Modeling &amp; Valuation</span>
+            <span class="skill-tag">Ind AS &amp; Statutory Audit</span>
+            <span class="skill-tag">GST &amp; Income Tax Compliance</span>
+            <span class="skill-tag">Cost Accounting</span>
+            <span class="skill-tag">SAP FI-CO</span>
+            <span class="skill-tag">Tally Prime</span>
+            <span class="skill-tag">Zoho Books</span>
+            <span class="skill-tag">Advanced Microsoft Excel</span>
+          </div>
+        </div>
+
+        <div class="about-subsection">
+          <h3>Qualifications &amp; Certifications</h3>
+          <ul>
+            <li><strong>Cost and Management Accountant (CMA)</strong> — Institute of Cost Accountants of India (ICMAI), Qualified June 2026</li>
+            <li><strong>SAP Finance &amp; Controlling (FI-CO) Power User</strong> — SAP Learning Hub</li>
+            <li><strong>e-Filing Certification (Income Tax, GST, TDS, ROC)</strong> — ICMAI</li>
+            <li><strong>Microsoft Office Specialist (Excel &amp; Word)</strong> — Microsoft Imagine Academy</li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section id="experience">
-      <h2>Experience</h2>
-      <div class="card">
-        <h3>Finance, Accounting &amp; Audit Intern — Suresh Ganesh &amp; Co.</h3>
-        <div class="meta">Hyderabad | 2025 – 2026</div>
-        <ul>
-          <li>Filed 150+ Income Tax Returns and prepared GSTR-1, GSTR-3B, GSTR-9, and GSTR-9C compliance filings.</li>
-          <li>Supported statutory bank audits, reviewed financial statements under Ind AS, and reconciled general ledgers in Tally Prime and Zoho Books.</li>
-          <li>Prepared Credit Monitoring Arrangement (CMA) projections for 10–15 client working capital and term loan proposals.</li>
-        </ul>
-      </div>
+    <section id="services">
+      <h2>Portfolio Services</h2>
+      <div class="services-grid">
+        <article class="service-card">
+          <h3>1. Income Tax</h3>
+          <p>Income tax return preparation and filing, tax planning, TDS reconciliation, computation support, and compliance assistance.</p>
+        </article>
 
-      <div class="card">
-        <h3>Finance &amp; Accounting Intern — Datla &amp; Associates</h3>
-        <div class="meta">Hyderabad | 2024 – 2025</div>
-        <ul>
-          <li>Reconciled TDS ledgers, organized trial balances, and prepared working schedules for statutory ROC compliance.</li>
-          <li>Compiled and verified financial statements across multi-entity client accounts in Tally Prime and Zoho Books.</li>
-        </ul>
-      </div>
-    </section>
+        <article class="service-card">
+          <h3>2. GST</h3>
+          <p>GST registration support, GSTR-1 and GSTR-3B filing, annual return assistance, reconciliation, and GST compliance reviews.</p>
+        </article>
 
-    <section id="projects">
-      <h2>Featured Projects &amp; Financial Models</h2>
-      <div class="card">
-        <h3>Equity Valuation &amp; 3-Statement Financial Model — TCS &amp; Netflix</h3>
-        <div class="meta">Financial Modeling | Valuation | Excel</div>
-        <p>Built dynamic 3-statement financial models incorporating historical performance analysis, revenue drivers, working capital schedules, and Discounted Cash Flow (DCF) valuation.</p>
-      </div>
+        <article class="service-card">
+          <h3>3. ROC Compliance</h3>
+          <p>Company and LLP statutory compliance, ROC filings, annual return support, financial statements, and MCA record maintenance.</p>
+        </article>
 
-      <div class="card">
-        <h3>Credit Monitoring Arrangement (CMA) &amp; Working Capital Models</h3>
-        <div class="meta">Corporate Finance | Bank Compliance</div>
-        <p>Structured multi-year financial projections, ratio analysis (DSCR, Current Ratio, MPBF), and cash flow statements for 10+ corporate banking facilities.</p>
-      </div>
-    </section>
+        <article class="service-card">
+          <h3>4. Financial Planning</h3>
+          <p>Personal and business financial planning, budgeting, cash-flow analysis, investment planning, CMA projections, and management reporting.</p>
+        </article>
 
-    <section id="skills">
-      <h2>Core Skills &amp; Tools</h2>
-      <div class="skills-grid">
-        <span class="skill-tag">FP&amp;A &amp; Variance Analysis</span>
-        <span class="skill-tag">Financial Modeling &amp; Valuation</span>
-        <span class="skill-tag">Ind AS &amp; Statutory Audit</span>
-        <span class="skill-tag">GST &amp; Income Tax Compliance</span>
-        <span class="skill-tag">Cost Accounting</span>
-        <span class="skill-tag">SAP FI-CO</span>
-        <span class="skill-tag">Tally Prime</span>
-        <span class="skill-tag">Zoho Books</span>
-        <span class="skill-tag">Advanced Microsoft Excel</span>
-      </div>
-    </section>
-
-    <section id="education">
-      <h2>Qualifications &amp; Certifications</h2>
-      <div class="card">
-        <ul>
-          <li><strong>Cost and Management Accountant (CMA)</strong> — Institute of Cost Accountants of India (ICMAI), Qualified June 2026</li>
-          <li><strong>SAP Finance &amp; Controlling (FI-CO) Power User</strong> — SAP Learning Hub</li>
-          <li><strong>e-Filing Certification (Income Tax, GST, TDS, ROC)</strong> — ICMAI</li>
-          <li><strong>Microsoft Office Specialist (Excel &amp; Word)</strong> — Microsoft Imagine Academy</li>
-        </ul>
+        <article class="service-card">
+          <h3>5. Other Finance Services</h3>
+          <p>Statutory and bank audits, ledger reconciliation, Ind AS reporting, cost accounting, financial modeling, and valuation support.</p>
+        </article>
       </div>
     </section>
   </main>
